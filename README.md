@@ -148,5 +148,3 @@ fastboot getvar all
    layanan unlock berbayar yang memakai programmer OPPO.
 
 ---
-Status: device tree siap build; menunggu (a) unlock bootloader, (b) mesin Linux
-dengan TWRP minimal manifest twrp-9.0.
