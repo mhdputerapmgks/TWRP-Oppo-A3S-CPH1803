@@ -19,7 +19,6 @@ uses a stock 4.9.82 prebuilt kernel.
 ## 2. Isi folder ini
 
 ```
-twrp/device/oppo/cph1803/
 ├── Android.bp
 ├── AndroidProducts.mk
 ├── BoardConfig.mk
